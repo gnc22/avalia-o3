@@ -1,0 +1,17 @@
+{
+  "name": "avaliacao3-prw2",
+  "version": "1.0.0",
+  "description": "Avaliacao 3 - PRW2 - API REST de Alunos com Express e JWT",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
